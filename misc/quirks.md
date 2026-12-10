@@ -85,7 +85,7 @@ For example, if you place a piston, with a block on top of it and a block on the
 
 |                                                    With Block                                                     |                                                     Without Block                                                      |
 | :-------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------: |
-| <img src="./images/quirks/biome_lava_level_64.png" alt="With Block On Top" style="width: 100%;" class="zoom"> | <img src="./images/quirks/biome_lava_level_32.png" alt="Without Block On Top" style="width: 100%;" class="zoom"> |
+| <img src="./images/quirks/WithBlock.png" alt="With Block On Top" style="width: 100%;" class="zoom"> | <img src="./images/quirks/WithoutBlock.png" alt="Without Block On Top" style="width: 100%;" class="zoom"> |
 
 ## Entities
 
