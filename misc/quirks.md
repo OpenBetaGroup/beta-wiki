@@ -75,6 +75,18 @@ TODO
 
 If a Dispenser is already being powered by a lever or redstone torch, a buttons can trigger Dispensers twice on both when it presses and resets. This is because the Dispenser gets a redstone-based block update, then checks if its being powered, discovering the power by the lever/redstone torch.
 
+### Redstone Torch and Piston
+
+When a torch is placed down, it checks every single face surrounding the torch and it sets the meta if the torch can be attached to that face.
+
+**This can be bugged.** 
+
+For example, if you place a piston, with a block on top of it and a block on the right side of the piston, then place a redstone torch on top of the right block, the meta of the torch will have a different direction (for this example, it will be south). However, when Minecraft actually places the block, it fixes itself which causes the torch to be in its up direction even though the meta is still different. Because of this, this does not cause the piston to be powered because the piston checks the surrounding area to see if it can powered, it sees the torch having the same direction as the face its checking. When the top block of the piston is removed, the torch will have the correct meta which in this case the up direction and the piston will actually be powered.
+
+|                                                    With Block                                                     |                                                     Without Block                                                      |
+| :-------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------------------------------------------: |
+| <img src="./images/quirks/biome_lava_level_64.png" alt="With Block On Top" style="width: 100%;" class="zoom"> | <img src="./images/quirks/biome_lava_level_32.png" alt="Without Block On Top" style="width: 100%;" class="zoom"> |
+
 ## Entities
 
 ### Entity Id overflow
